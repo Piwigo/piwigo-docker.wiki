@@ -1,6 +1,4 @@
-# Environment file updates
-
-## 15.7.0
+# 15.7.0
 
 ```diff
 db_user_password=
