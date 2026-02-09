@@ -2,8 +2,6 @@
 
 ## 15.7.0
 
-### Template
-
 ```diff
 db_user_password=
 piwigo_port=8080
