@@ -39,11 +39,11 @@ Copy over your files :
 
 ```bash
 docker cp ./db_dump.sql CONTAINER-NAME-piwigo-db-1:/
-docker cp /path/to/your/backup/upload CONTAINER-NAME-piwigo-main-1:/var/www/html/piwigo//var/www/html/piwigo/upload
-docker cp /path/to/your/backup/galleries CONTAINER-NAME-piwigo-main-1:/var/www/html/piwigo//var/www/html/piwigo/upload/galleries
+docker cp /path/to/your/backup/upload CONTAINER-NAME-piwigo-main-1:/var/www/html/piwigo/upload
+docker cp /path/to/your/backup/galleries CONTAINER-NAME-piwigo-main-1:/var/www/html/piwigo/upload/galleries
 ```
 
-Now connect to your container `docker exec -it piwigodockerofficiel-piwigo-db-1 bash` and login to mariadb with `mariadb -u root -p` and the password you wrote in the compose file.
+Now connect to your database container using `docker exec -it piwigodockerofficiel-piwigo-db-1 bash` and login to mariadb with `mariadb -u root -p` and the password you wrote in the compose file.
 
 Create a database named `piwigodb_import` and grant the right `GRANT ALL PRIVILEGES ON piwigodb_import.* TO piwigodb_user;` and `FLUSH PRIVILEGES;` quit the mariadb shell
 
