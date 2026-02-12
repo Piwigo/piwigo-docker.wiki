@@ -51,4 +51,8 @@ To import the database run `mariadb -u root -p piwigodb_import < /db_dump.sql`
 
 Stop all containers by running `docker compose down` and restart them by running `docker compose up -d`
 
+## Switching to the imported database
+
+Edit `piwigo-data/piwigo/local/config/database.inc.php` replacing the database with `piwigodb_import` (Don't forget to adjust the table prefix if you modified it in your previous install)
+
 You should be able to see all your images.
