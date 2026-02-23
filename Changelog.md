@@ -1,4 +1,4 @@
-# [16.2.0](https://piwigo.org/release-16.2.0) (09/01/2026)
+# [16.2.0](https://piwigo.org/release-16.2.0)a (09/01/2026)
 
 - Updated to Piwigo 16.2.0
 - Upgrade to PHP 8.4
