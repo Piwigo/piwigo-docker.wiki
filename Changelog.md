@@ -3,6 +3,7 @@
 Released 09/01/2026
 
 - Add `piwigo-docker.info` an info file containing metadata about the image
+- Migrate s6 scripts from legacy-init to the new modern s6 service definition
 
 # 16.2.0a
 
