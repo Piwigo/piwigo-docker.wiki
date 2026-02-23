@@ -1,4 +1,8 @@
-# [16.2.0](https://piwigo.org/release-16.2.0)a (09/01/2026)
+# [16.2.0](https://piwigo.org/release-16.2.0)b (09/01/2026)
+
+- Add `piwigo-docker.info` an info file containing metadata about the image
+
+# [16.2.0](https://piwigo.org/release-16.2.0)a (30/12/2025)
 
 - Updated to Piwigo 16.2.0
 - Upgrade to PHP 8.4
