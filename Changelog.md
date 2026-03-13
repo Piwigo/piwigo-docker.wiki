@@ -2,7 +2,7 @@
 
 Released 26/02/2026
 
-- Updated to Piwigo [16.2.0](https://piwigo.org/release-16.3.0)
+- Updated to Piwigo [16.3.0](https://piwigo.org/release-16.3.0)
 - Fixed an issue with a upgrade script preventing updates (introduced in 16.2.0b)
 
 # 16.2.0b
