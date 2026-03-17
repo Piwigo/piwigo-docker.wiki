@@ -1,3 +1,9 @@
+# 16.3.0b
+
+Released 17/03/2026
+
+- Fix mail sending issue (`Mailer Error: Could not instantiate mail function`) by adding Postfix as the default MTA
+
 # 16.3.0a
 
 Released 26/02/2026
