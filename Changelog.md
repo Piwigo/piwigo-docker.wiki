@@ -2,7 +2,7 @@
 
 Released 24/03/2026
 
-- Allow users to set folder ownership in `.env` (see [.env changes](https://github.com/Piwigo/piwigo-docker/wiki/Environment-file-updates#1630c))
+- Allow users to set folder ownership in `.env` (see [`.env` changes](https://github.com/Piwigo/piwigo-docker/wiki/Environment-file-updates#1630c))
 
 # 16.3.0b
 
