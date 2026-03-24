@@ -1,4 +1,4 @@
-# This not necessary since Piwigo docker 16.3.0c, you use PIWIGO_UID/PIWIGO_GID instead 
+## This not necessary since Piwigo docker 16.3.0c, you use PIWIGO_UID/PIWIGO_GID instead 
 
 If you try to copy files to your piwigo docker instance and are not able to due to missing permissions do **not change file ownership**
 
