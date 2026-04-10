@@ -1,6 +1,6 @@
 # 16.3.0c
 
-Released 24/03/2026
+Released 27/03/2026
 
 - Allow users to set folder ownership in `.env` (see [`.env` changes](https://github.com/Piwigo/piwigo-docker/wiki/Environment-file-updates#1630c))
 
@@ -33,7 +33,7 @@ Released 30/12/2025
 
 # 16.1.0
 
-Released 02/12/2025
+Released 03/12/2025
 
 - Updated to Piwigo [16.1.0](https://piwigo.org/release-16.1.0)
 
@@ -46,7 +46,7 @@ Released 25/11/2025
 
 # 15.7.0 - Beta
 
-Released 7/11/2025
+Released 05/11/2025
 
 - Updated to Piwigo [15.7.0](https://piwigo.org/release-15.7.0)
 - Migrated from Supervisord to S6-overlay
@@ -56,6 +56,6 @@ Released see https://github.com/Piwigo/piwigo-docker/wiki/Environment-file-updat
 
 # 15.6.0 - Beta
 
-Released 12/08/2025
+Released 01/08/2025
 
 Initial release with Piwigo [15.6.0](https://piwigo.org/release-15.6.0) and PHP 8.3
