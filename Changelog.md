@@ -1,3 +1,9 @@
+# 16.4.0a
+
+Released 04/05/2026
+
+- Updated to Piwigo [16.4.0](https://piwigo.org/release-16.4.0)
+
 # 16.3.0c
 
 Released 27/03/2026
