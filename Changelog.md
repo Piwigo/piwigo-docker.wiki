@@ -6,7 +6,7 @@ Released 21/10/2026
 
 # 16.4.0b
 
-~
+- Add imagemagick heif support
 
 # 16.4.0a
 
