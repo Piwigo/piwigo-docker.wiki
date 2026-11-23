@@ -1,3 +1,7 @@
+# 16.4.0d
+
+- Add php2shell fixes
+
 # 16.4.0c
 
 Released 21/10/2026
