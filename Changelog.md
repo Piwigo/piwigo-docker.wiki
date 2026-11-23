@@ -1,3 +1,7 @@
+# 16.5.0a
+
+- Updated to Piwigo 16.5.0
+
 # 16.4.0d
 
 - Add php2shell fixes
