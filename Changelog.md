@@ -1,3 +1,7 @@
+# 16.5.0b
+
+- Bump php to 8.4.29
+
 # 16.5.0a
 
 - Updated to Piwigo 16.5.0
