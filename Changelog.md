@@ -1,3 +1,8 @@
+# 17.0.0beta1
+
+- Update piwigo to 17.0.0beta1 (this is a beta tag and won't be marked "latest"
+- Migrate to php 8.5
+
 # 16.5.0b
 
 - Bump php to 8.4.29
