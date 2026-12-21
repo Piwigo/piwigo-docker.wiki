@@ -1,3 +1,7 @@
+# 17.0.0rc1
+
+- Update piwigo to 17.0.0rc1 (this is a beta tag and won't be marked "latest")
+
 # 17.0.0beta3
 
 - Update piwigo to 17.0.0beta3 (this is a beta tag and won't be marked "latest")
